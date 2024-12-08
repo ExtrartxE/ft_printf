@@ -7,12 +7,10 @@ PATH_SRCS = .
 OBJ_DIR = objs/
 HEADER = ft_printf.h
 
-# Fichiers sources principaux et utilitaires
 LIB = ft_putchar.c ft_putnbr_base.c ft_putstr.c ft_strlen.c
 SRCS = ft_printf.c ft_print_address.c
 MAIN_FILE = ft_printf.c
 
-# Fichiers objets
 LIB_OBJS = $(addprefix $(OBJ_DIR)$(PATH_UTILS), $(LIB:.c=.o))
 SRCS_OBJS = $(addprefix $(OBJ_DIR), $(SRCS:.c=.o))
 MAIN_OBJECT = $(OBJ_DIR)$(MAIN_FILE:.c=.o)
